@@ -1,7 +1,5 @@
 # mashrufehsan.com
 
-A one-page portfolio for **Md. Mashruf Ehsan**, built with [Astro](https://astro.build).
-
 ## Run it
 
 ```sh
@@ -30,4 +28,4 @@ command.
 - Favicon: `public/favicon.svg`
 
 The contact address is currently set to `hello@mashrufehsan.com` in
-`src/pages/index.astro` — change it if that is not your email.
+`src/pages/index.astro`. Change it if that is not your email.
