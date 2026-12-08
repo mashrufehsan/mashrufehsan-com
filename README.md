@@ -26,6 +26,3 @@ command.
 - Styles, colors, and layout: `src/styles/global.css`
 - Site URL and metadata: `astro.config.mjs`, `src/layouts/Layout.astro`
 - Favicon: `public/favicon.svg`
-
-The contact address is currently set to `hello@mashrufehsan.com` in
-`src/pages/index.astro`. Change it if that is not your email.
