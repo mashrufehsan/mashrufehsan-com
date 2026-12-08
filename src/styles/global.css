@@ -143,6 +143,11 @@ main {
   line-height: 0;
 }
 
+.time .mark {
+  display: inline-block;
+  transform: translateY(-0.04em);
+}
+
 .role strong {
   color: var(--ink);
   font-weight: 550;
