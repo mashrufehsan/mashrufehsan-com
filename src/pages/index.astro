@@ -15,7 +15,7 @@ import Layout from '../layouts/Layout.astro';
       <section class="hero" aria-labelledby="name">
         <p class="role">
           <span
-            ><strong>Jr. Software Engineer</strong> @
+            ><span class="mark" aria-hidden="true">.</span><strong>Jr. Software Engineer</strong> @
             <a
               href="https://w3engineers.com/"
               target="_blank"
@@ -80,7 +80,8 @@ import Layout from '../layouts/Layout.astro';
 
     <footer class="site-footer">
       <span class="time"
-        >Dhaka · <span id="clock">--:--</span> <span class="tz">GMT+6</span></span
+        ><span class="mark" aria-hidden="true">.</span>Dhaka ·
+        <span id="clock">--:--</span> <span class="tz">GMT+6</span></span
       >
     </footer>
   </div>
